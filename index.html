@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circunstancias Atenuantes - Resumen Interactivo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            display: flex;
+            align-items: center;
+        }
+        
+        .section h2::before {
+            content: "📌";
+            margin-right: 10px;
+        }
+        
+        .section h3 {
+            color: #34495e;
+            margin: 20px 0 15px 0;
+            font-size: 1.4em;
+        }
+        
+        .info-box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 4px solid #3498db;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .warning-box {
+            background: #fff3cd;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 4px solid #ffc107;
+        }
+        
+        .important-box {
+            background: #d1ecf1;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 4px solid #17a2b8;
+        }
+        
+        .concept-card {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .concept-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+        
+        .concept-title {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+        
+        ul, ol {
+            margin-left: 25px;
+            margin-top: 10px;
+        }
+        
+        li {
+            margin: 8px 0;
+        }
+        
+        .highlight {
+            background: #fffacd;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        th {
+            background: #667eea;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+        
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        tr:hover {
+            background: #f5f5f5;
+        }
+        
+        .example {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #4caf50;
+        }
+        
+        .example::before {
+            content: "💡 Ejemplo: ";
+            font-weight: bold;
+            color: #2e7d32;
+        }
+        
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e0e0;
+        }
+        
+        .btn {
+            padding: 12px 24px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s ease;
+        }
+        
+        .btn:hover {
+            background: #5568d3;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+            
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            .section h2 {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚖️ Circunstancias Atenuantes</h1>
+            <p>Derecho Penal II - Resumen Interactivo</p>
+            <p style="font-size: 0.9em; margin-top: 10px;">Páginas 82-88</p>
+        </header>
+        
+        <div class="content">
+            <!-- CONCEPTO GENERAL -->
+            <div class="section">
+                <h2>Conceptos Fundamentales</h2>
+                
+                <div class="concept-card">
+                    <div class="concept-title">📋 ¿Qué son las Circunstancias Modificatorias?</div>
+                    <p>Son <span class="highlight">situaciones descritas por la ley</span> que determinan la magnitud de la pena al caso concreto, <strong>aumentándola o disminuyéndola</strong> a partir de ciertos límites preestablecidos en forma abstracta para cada tipo.</p>
+                </div>
+            </div> <!-- CLASIFICACIÓN -->
+            <div class="section">
+                <h2>Clasificación de las Circunstancias Modificatorias</h2>
+                
+                <h3>1️⃣ Según sus efectos:</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tipo</th>
+                                <th>Descripción</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Atenuantes</strong></td>
+                                <td>Su concurrencia determina la imposición de una pena <span class="highlight">más benigna</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Agravantes</strong></td>
+                                <td>Cuando concurren, el hecho es sancionado <span class="highlight">más severamente</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Mixtas</strong></td>
+                                <td>En algunos casos aumentan la pena y en otros ocasionan un tratamiento más favorable</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <h3>2️⃣ Según la extensión de sus efectos:</h3>
+                <div class="info-box">
+                    <p><strong>🔵 Genéricas:</strong> Operan en cualquier delito o en la mayoría de ellos (arts. 11 y 12 CP)</p>
+                </div>
+                <div class="info-box">
+                    <p><strong>🔴 Específicas:</strong> Solo operan respecto de determinados hechos punibles en los que se encuentran expresamente contempladas</p>
+                </div>
+                
+                <h3>3️⃣ Según su fundamento:</h3>
+                <ul>
+                    <li>Aquellas que persiguen <strong>fines político-criminales</strong></li>
+                    <li>Relativas a la <strong>personalidad del autor</strong></li>
+                    <li>Afectan a la <strong>antijuridicidad</strong> o a la <strong>imputación personal</strong> del hecho</li>
+                </ul>
+                
+                <div class="warning-box">
+                    <strong>⚠️ Nota importante:</strong> Cuando el fundamento se incorpora al "tipo de hecho punible", determinándolo, se transforma en un elemento de éste, calificándolo o privilegiándolo, lo que tendrá importancia en los concursos de leyes.
+                </div>
+                
+                <h3>4️⃣ En atención a su naturaleza:</h3>
+                <div class="concept-card">
+                    <div class="concept-title">Subjetivas o Personales</div>
+                    <p>Consisten en la disposición moral del sujeto, en sus relaciones con el ofendido o en cualquier causa "personal".</p>
+                    <p><strong>👉 NO se comunican</strong> - Solo agravan o atenúan la pena de aquellos en quienes concurran</p>
+                </div>
+                
+                <div class="concept-card">
+                    <div class="concept-title">Objetivas</div>
+                    <p>Consisten en la ejecución material del hecho o en los medios empleados para realizarlo.</p>
+                    <p><strong>👉 SÍ se comunican</strong> - Atenúan o agravan la responsabilidad de los que las conocían antes o en el momento de la conducta o cooperación con el delito</p>
+                </div>
+                
+                <h3>5️⃣ Según la regulación de sus efectos:</h3>
+                <div class="info-box">
+                    <p><strong>De efectos comunes:</strong> Sus efectos se encuentran regulados de forma general en los arts. 65 y 68 CP</p>
+                </div>
+                <div class="info-box">
+                    <p><strong>De efectos especiales:</strong> Producen efectos atenuatorios o agravatorios más significativos para cada caso en las disposiciones que las establecen</p>
+                    <p style="margin-top: 10px;">➡️ En el caso concreto de las atenuantes suelen llamarse <span class="highlight">"privilegiadas"</span></p>
+                </div>
+            </div> <!-- CIRCUNSTANCIAS ATENUANTES -->
+            <div class="section">
+                <h2>Circunstancias Atenuantes (Art. 11 CP)</h2>
+                
+                <div class="important-box">
+                    <p><strong>🔒 Numerus Clausus:</strong> Solo existen las que el ordenamiento jurídico regula expresamente</p>
+                    <p><strong>❌ NO existen atenuantes "analógicas"</strong></p>
+                </div>
+            </div>
+            
+            <!-- ATENUANTE A: EXIMENTES INCOMPLETAS -->
+            <div class="section">
+                <h2>A) Eximentes Incompletas (Art. 11 N° 1)</h2>
+                
+                <div class="concept-card">
+                    <div class="concept-title">📜 Texto Legal</div>
+                    <p>"Son circunstancias atenuantes: <em>las expresadas en el artículo anterior, cuando no concurren todos los requisitos necesarios para eximir de responsabilidad en sus respectivos casos</em>"</p>
+                </div>
+                
+                <div class="info-box">
+                    <h4>💡 ¿Qué significa esto?</h4>
+                    <p>Son circunstancias que normalmente se aplican como <strong>eximentes de responsabilidad</strong>, pero que por carecer de 1 o más elementos, NO pueden originar ese efecto.</p>
+                    <p>Sin perjuicio de ello, se les reconoce su capacidad de <span class="highlight">atenuar la pena</span></p>
+                </div>
+                
+                <h3>⚖️ Casos sin discusión:</h3>
+                <div class="concept-card">
+                    <p>Son aplicables como atenuantes de eficacia ordinaria las eximentes que <strong>constan de requisitos</strong>, pero NO concurren el mayor número de ellos:</p>
+                    <ul>
+                        <li>Art. 10 N° 4, 5, 6: <strong>Legítima defensa</strong></li>
+                        <li>Art. 10 N° 7: <strong>Estado de necesidad justificante</strong></li>
+                        <li>Art. 10 N° 11: <strong>Estado de necesidad exculpante</strong></li>
+                    </ul>
+                </div>
+                
+                <h3>🤔 Casos con discusión:</h3>
+                <div class="warning-box">
+                    <p>Se discute si son aplicables como atenuantes las eximentes que <strong>NO constan de requisitos formales</strong></p>
+                    <div class="example">
+                        Art. 10 N° 1: Imputabilidad disminuida
+                    </div>
+                </div>
+                
+                <h3>📊 ¿Todas las eximentes pueden transformarse en atenuantes?</h3>
+                
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Eximente</th>
+                                <th>¿Se puede fraccionar?</th>
+                                <th>Explicación</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="background: #ffebee;">
+                                <td><strong>10 N° 2</strong></td>
+                                <td>❌ NO</td>
+                                <td>Se refiere a la RPA (responsabilidad penal adolescente) - No admite gradación</td>
+                            </tr>
+                            <tr style="background: #ffebee;">
+                                <td><strong>10 N° 8</strong></td>
+                                <td>❌ NO</td>
+                                <td>Caso fortuito - Tiene regla especial: art. 71 en relación con art. 490</td>
+                            </tr>
+                            <tr style="background: #ffebee;">
+                                <td><strong>10 N° 13</strong></td>
+                                <td>❌ NO</td>
+                                <td>Delito imprudente - Estructura binaria no susceptible de gradación cualitativa</td>
+                            </tr>
+                            <tr style="background: #e8f5e9;">
+                                <td><strong>10 N° 1</strong></td>
+                                <td>✅ SÍ</td>
+                                <td>Imputabilidad disminuida - Moralmente divisible (intensidad de la imputabilidad)</td>
+                            </tr>
+                            <tr style="background: #e8f5e9;">
+                                <td><strong>10 N° 9</strong></td>
+                                <td>✅ SÍ</td>
+                                <td>Fuerza irresistible o miedo insuperable - Moralmente divisible (intensidad)</td>
+                            </tr>
+                            <tr style="background: #e8f5e9;">
+                                <td><strong>10 N° 10</strong></td>
+                                <td>✅ SÍ</td>
+                                <td>Cumplimiento de un deber, ejercicio legítimo de derecho</td>
+                            </tr>
+                            <tr style="background: #e8f5e9;">
+                                <td><strong>10 N° 12</strong></td>
+                                <td>✅ SÍ</td>
+                                <td>Omisión por causa legítima</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div> <h3>🎯 Opinión Mayoritaria:</h3>
+                <div class="important-box">
+                    <p>Pueden convertirse en atenuantes:</p>
+                    <ul>
+                        <li>✅ Las eximentes que contemplan requisitos enumerados expresamente</li>
+                        <li>✅ Las que admiten división o graduación intelectual o moral</li>
+                    </ul>
+                    <p style="margin-top: 15px;"><strong>Por lo tanto:</strong> Al menos tienen el efecto de una <span class="highlight">atenuante de eficacia ordinaria</span> sujeta a los arts. 65 a 68 CP</p>
+                </div>
+                
+                <h3>⚡ Efecto Extraordinario: Art. 73 CP</h3>
+                <div class="concept-card" style="border-left: 4px solid #ff6b6b;">
+                    <div class="concept-title">🔥 Depuración del Marco Penal (Art. 73 CP)</div>
+                    <p><strong>Texto legal:</strong> "Se aplicará asimismo la pena inferior en uno, dos o tres grados al mínimo de los señalados por la ley, cuando el hecho no fuere del todo excusable por falta de alguno de los requisitos que se exigen para eximir de responsabilidad criminal en los respectivos casos de que trata el art. 10, <span class="highlight">siempre que concurra el mayor número de ellos</span>"</p>
+                    
+                    <div style="margin-top: 20px; padding: 15px; background: #fff3e0; border-radius: 8px;">
+                        <p><strong>📌 Características:</strong></p>
+                        <ul>
+                            <li>El tribunal aplicará la pena menor en <strong>1, 2 o 3 grados</strong> al mínimo de los señalados por la ley</li>
+                            <li>La rebaja es <span class="highlight">IMPERATIVA</span></li>
+                            <li>La determinación de la magnitud es <span class="highlight">FACULTATIVA</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <h3>🔍 ¿Cuándo se aplica el Art. 73?</h3>
+                
+                <div class="warning-box">
+                    <p><strong>📚 Opinión Mayoritaria:</strong></p>
+                    <p>El art. 73 CP SOLO se aplica respecto de aquellas eximentes que tienen <strong>requisitos numerados formalmente en el art. 10 CP</strong>, cuando concurra:</p>
+                    <ol style="margin-top: 10px;">
+                        <li><strong>El mayor número de requisitos</strong>, Y</li>
+                        <li><strong>El requisito básico esencial</strong></li>
+                    </ol>
+                </div>
+                
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Eximente</th>
+                                <th>Requisito Básico Esencial</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Art. 10 N° 4, 5 y 6</strong><br>Legítima defensa</td>
+                                <td>✅ Debe concurrir la <span class="highlight">agresión ilegítima</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Art. 10 N° 7</strong><br>Estado de necesidad justificante</td>
+                                <td>✅ Debe concurrir la <span class="highlight">realidad o peligro inminente del mal que se trata de evitar</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Art. 10 N° 11</strong><br>Estado de necesidad exculpante</td>
+                                <td>✅ Debe concurrir un <span class="highlight">mal grave para su persona o derecho o los de un tercero</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="example">
+                    <strong>Legítima defensa incompleta:</strong> Una persona es atacada (agresión ilegítima ✅) y se defiende, pero usa una fuerza desproporcionada (falta necesidad racional del medio empleado ❌). Como concurre el requisito básico (agresión) y el mayor número de requisitos, puede aplicarse el art. 73.
+                </div>
+                
+                <div class="info-box">
+                    <p><strong>🔵 Opinión Minoritaria:</strong></p>
+                    <p>También es aplicable el art. 73 tratándose de <strong>eximentes divisibles moralmente</strong></p>
+                </div>
+            </div><!-- ATENUANTE B: MÓVILES DEL AGENTE -->
+            <div class="section">
+                <h2>B) Atenuantes fundadas en los móviles del agente (Art. 11 N° 3, 4, 5 y 10)</h2>
+                
+                <div class="important-box">
+                    <p><strong>💭 También conocidas como:</strong> Atenuantes pasionales o emocionales</p>
+                    <p>Atenúan la pena a quien ha obrado en circunstancias que normalmente provocan una <span class="highlight">perturbación anímica</span> más o menos profunda, y una formación de la voluntad anómala</p>
+                </div>
+                
+                <h3>1️⃣ Art. 11 N° 3: Provocación o Amenaza</h3>
+                <div class="concept-card">
+                    <div class="concept-title">📜 Texto Legal</div>
+                    <p>"La de haber precedido <strong>inmediatamente</strong> de parte del ofendido, provocación o amenaza <strong>proporcionada</strong> al delito"</p>
+                </div>
+                
+                <div class="info-box">
+                    <h4>🔑 Elementos clave:</h4>
+                    <p><strong>📍 "Provocar":</strong> Causar u ocasionar. Cualquier conducta capaz de crear en el sujeto una exaltación conducente a cometer el hecho.</p>
+                    <p style="margin-top: 10px;"><strong>⚠️ NO es una agresión</strong> en el sentido del art. 10 N° 4, 5 o 6 CP</p>
+                </div>
+                
+                <div class="info-box">
+                    <p><strong>📍 "Amenaza":</strong> Advertencia de que se hará víctima de un daño al autor o a un tercero con el que se encuentre vinculado.</p>
+                    <ul style="margin-top: 10px;">
+                        <li>❌ NO requiere ser real</li>
+                        <li>✅ Basta que el autor, atendidas las circunstancias, pueda creer seriamente que puede ser víctima de ellas</li>
+                        <li>❌ NO deben ser necesariamente graves</li>
+                        <li>✅ PERO SÍ deben ser <span class="highlight">proporcionales al delito cometido</span> (criterio del hombre medio)</li>
+                    </ul>
+                </div>
+                
+                <div class="warning-box">
+                    <p><strong>⏱️ Requisito temporal:</strong> La provocación debe haber precedido <span class="highlight">INMEDIATAMENTE</span> a la ejecución del hecho</p>
+                </div>
+                
+                <h3>2️⃣ Art. 11 N° 4: Vindicación Próxima</h3>
+                <div class="concept-card">
+                    <div class="concept-title">📜 Texto Legal</div>
+                    <p>"La de haberse ejecutado el hecho en <strong>vindicación próxima</strong> de una <strong>ofensa grave</strong> causada al autor, a su cónyuge, a su conviviente, a sus parientes legítimos por consanguinidad o afinidad en toda la línea recta o en la colateral hasta el segundo grado inclusive, a sus padres o hijos naturales o ilegítimos reconocidos"</p>
+                </div>
+                
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Concepto</th>
+                                <th>Explicación</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Vindicación</strong></td>
+                                <td>Es menester que exista un <span class="highlight">propósito de venganza</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Venganza</strong></td>
+                                <td>Concepción amplia: NO solo actos de injuria, sino también cualquier conducta lesiva o dañosa para otra persona</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ofensa grave</strong></td>
+                                <td>Debe tener cierta magnitud. NO es necesario que sea real, basta que el autor haya podido representársela de manera verosímil según las circunstancias</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="info-box">
+                    <h4>⏱️ Diferencia temporal con el N° 3:</h4>
+                    <p><strong>N° 3:</strong> Requiere <span class="highlight">INMEDIATEZ</span></p>
+                    <p><strong>N° 4:</strong> Requiere <span class="highlight">PROXIMIDAD</span> (menos estricto)</p>
+                </div>
+                
+                <div class="warning-box">
+                    <p><strong>⚠️ Importante:</strong></p>
+                    <ul>
+                        <li>NO implica necesariamente una alteración psicológica (puede ocurrir con actitud fría)</li>
+                        <li>La ofensa debe proceder de la <strong>misma persona</strong> sobre la cual recae la conducta</li>
+                    </ul>
+                </div>
+                
+                <h3>3️⃣ Art. 11 N° 5: Arrebato u Obcecación</h3>
+                <div class="concept-card">
+                    <div class="concept-title">📜 Texto Legal</div>
+                    <p>"La de obrar por estímulos tan poderosos que naturalmente hayan producido <strong>arrebato u obcecación</strong>"</p>
+                </div>
+                
+                <div class="important-box">
+                    <p><strong>🧠 Requiere:</strong> Perturbación anímica <span class="highlight">REAL</span> en el sujeto (debe estar acreditada)</p>
+                </div>
+                
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Concepto</th>
+                                <th>Definición</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>😡 Arrebato</strong></td>
+                                <td>Perturbación intensa en la <span class="highlight">capacidad de autocontrol</span> de la persona</td>
+                            </tr>
+                            <tr>
+                                <td><strong>🌀 Obcecación</strong></td>
+                                <td>Alteración de las <span class="highlight">facultades racionales</span> que impiden una adecuada dirección en la conducta conforme al "sentido"</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="info-box">
+                    <p><strong>💡 Doctrina dominante:</strong> A pesar de la conjunción "Y" en el texto legal, puede concurrir <span class="highlight">SOLO UNA</span> (arrebato u obcecación)</p>
+                </div>
+                
+                <div class="concept-card">
+                    <h4>🎯 Características del estímulo:</h4>
+                    <ul>
+                        <li>Puede ser de <strong>cualquier clase</strong></li>
+                        <li>❌ NO es exigible su licitud</li>
+                        <li>❌ NO es exigible que sea moralmente aceptable</li>
+                        <li>✅ Debe ser de tal intensidad que <span class="highlight">"naturalmente"</span> cause arrebato u obcecación (baremo del hombre medio)</li>
+                    </ul>
+                </div>
+                
+                <div class="warning-box">
+                    <p><strong>⚠️ Discusión de género:</strong> Se discute su procedencia en casos como ataques de celos. Ejemplo que antes era clásico pero ya no es válido: "cuando el sujeto sufre un ataque de celos al ver a su amante con un tercero"</p>
+                </div>
+                
+                <div class="info-box">
+                    <p><strong>⏱️ Requisito temporal:</strong> La ley <span class="highlight">NO reguló</span> una exigencia de tiempo en esta atenuante</p>
+                </div> <div class="info-box">
+                    <p><strong>⏱️ Requisito temporal:</strong> La ley <span class="highlight">NO reguló</span> una exigencia de tiempo en esta atenuante</p>
+                </div>
+            
+            <!-- ATENUANTE C: PERSONALIDAD -->
+            <div class="section">
+                <h2>C) Atenuantes fundadas en la personalidad del sujeto (Art. 11 N° 6)</h2>
+                
+                <div class="concept-card">
+                    <div class="concept-title">📜 Texto Legal</div>
+                    <p>"<strong>Irreprochable conducta anterior</strong>"</p>
+                </div>
+                
+                <div class="important-box">
+                    <h4>🔍 ¿Qué significa "irreprochable"?</h4>
+                    <p>La conducta debe ser <span class="highlight">"exenta de tacha"</span></p>
+                    <p><strong>❌ NO significa un pasado "virtuoso"</strong> - esto no es exigido por la norma</p>
+                </div>
+                
+                <div class="info-box">
+                    <h4>⚖️ Criterio en la práctica judicial:</h4>
+                    <p>Se considera cumplido este requisito cuando la persona <strong>NO tiene condenas anteriores</strong> a la ejecución del hecho</p>
+                    <p style="margin-top: 10px;">✅ Incluso podría concurrir la atenuante cuando las condenas han sido por:</p>
+                    <ul style="margin-top: 10px;">
+                        <li>Faltas</li>
+                        <li>Delitos imprudentes</li>
+                    </ul>
+                </div>
+                
+                <h3>📚 Opiniones doctrinarias:</h3>
+                
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Autor</th>
+                                <th>Interpretación</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Cury</strong></td>
+                                <td>
+                                    Lo decisivo NO es el hecho de no haber sido nunca sancionada sino la <span class="highlight">perseverancia para resistir una tendencia criminal</span>.
+                                    <br><br>
+                                    Basta con que concurra el extracto de filiación y antecedentes exento de anotaciones condenatorias.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Novoa</strong></td>
+                                <td>
+                                    <strong>"Anterior":</strong> La conducta irreprochable debe alcanzar a <span class="highlight">toda la vida del sujeto</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Garrido</strong></td>
+                                <td>
+                                    Se debe vincular al <strong>caso concreto</strong> y no a todos los años de vida.
+                                    <br><br>
+                                    NO deben ser consideradas las sanciones de juventud (discusión en relación a la agravante de reincidencia)
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Cury y Etcheberry</strong></td>
+                                <td>
+                                    ❌ NO deben considerarse hechos de poca relevancia jurídica, como las faltas
+                                    <br><br>
+                                    ❌ NO es necesario presentar "testigos de conducta"
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- ATENUANTE D: CONDUCTA POSTERIOR -->
+            <div class="section">
+                <h2>D) Atenuantes fundadas en la conducta del sujeto posterior al delito (Art. 11 N° 7, 8 y 9)</h2>
+                
+                <h3>1️⃣ Art. 11 N° 7: Reparación del Mal Causado</h3>
+                <div class="concept-card">
+                    <div class="concept-title">📜 Texto Legal</div>
+                    <p>"<strong>Procurar reparar con celo el mal causado o evitar sus ulteriores perniciosas consecuencias</strong>"</p>
+                </div>
+                
+                <div class="info-box">
+                    <h4>🔑 Características:</h4>
+                    <ul>
+                        <li>❌ NO requiere que concurran <strong>motivos altruistas</strong></li>
+                        <li>❌ NO requiere que se originen <strong>espontáneamente</strong></li>
+                        <li>✅ <strong>"Celo":</strong> Debe constituir un <span class="highlight">esfuerzo de consideración</span> para el sujeto</li>
+                    </ul>
+                </div>
+                
+                <div class="example">
+                    Un depósito a favor de la familia de la víctima por $300.000 NO tiene la misma significación para una persona con una renta superior a los 5 millones de pesos mensuales que para una que tiene un sueldo de $200.000 → El "celo" se evalúa según la situación económica del sujeto
+                </div>
+                
+                <div class="important-box">
+                    <h4>🔗 Relación con salidas alternativas:</h4>
+                    <p>Se relaciona con las salidas alternativas contempladas en el CPP, especialmente con los <strong>acuerdos reparatorios</strong> que proceden en:</p>
+                    <ul style="margin-top: 10px;">
+                        <li>Delitos imprudentes</li>
+                        <li>Lesiones menos graves</li>
+                        <li>Delitos que afecten a bienes jurídicos disponibles de carácter patrimonial</li>
+                    </ul>
+                    <p style="margin-top: 10px;"><strong>⚡ Efecto:</strong> En tal caso, su efecto será <span class="highlight">aún mayor que el de la atenuante</span>, ya que permitirá decretar el <strong>sobreseimiento definitivo</strong> en la causa</p>
+                </div>
+                
+                <div class="warning-box">
+                    <p>⚠️ NO aplica en algunas clases de delitos (Ej: Ley 20.000 - Tráfico de drogas)</p>
+                </div>
+                
+                <h3>2️⃣ Art. 11 N° 8: Denuncia y Confesión</h3>
+                <div class="concept-card">
+                    <div class="concept-title">📜 Texto Legal</div>
+                    <p>"Si <strong>pudiendo eludir la acción de justicia</strong> por medio de la fuga o ocultándose, <strong>se ha denunciado y confesado el delito</strong>"</p>
+                </div>
+                
+                <div class="info-box">
+                    <h4>🎯 Fundamento:</h4>
+                    <p><strong>Utilitario</strong> - Se premia la conducta que favorece la acción de la justicia</p>
+                </div>
+                
+                <div class="concept-card">
+                    <h4>📋 Requisitos:</h4>
+                    <ol>
+                        <li><strong>Posibilidad de eludir la justicia:</strong>
+                            <ul>
+                                <li>El sujeto pudo eludir la acción de la justicia y NO lo hizo</li>
+                                <li>NO se trata de una <strong>certeza</strong>, sino de una <span class="highlight">probabilidad razonable</span> de hacerlo</li>
+                            </ul>
+                        </li>
+                        <li><strong>Comparecencia ante la justicia:</strong>
+                            <ul>
+                                <li>Se busca que la persona "comparezca" ante la justicia en <strong>sentido amplio</strong></li>
+                                <li>✅ Incluso si el procedimiento ya se encuentra iniciado</li>
+                            </ul>
+                        </li>
+                        <li><strong>Confesión:</strong>
+                            <ul>
+                                <li>❌ NO se requiere que se declare culpable</li>
+                                <li>✅ También se otorga a quien reconoce su participación pero incorpora elementos eximentes o atenuantes</li>
+                                <li>✅ Incluso si esos elementos NO fueron reconocidos en la sentencia</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </div>
+                
+                <h3>3️⃣ Art. 11 N° 9: Colaboración Sustancial</h3>
+                <div class="concept-card">
+                    <div class="concept-title">📜 Texto Legal</div>
+                    <p>"Si ha <strong>colaborado sustancialmente al esclarecimiento de los hechos</strong>, sin que la colaboración sea asimismo constitutiva de cooperación eficaz de conformidad con la ley"</p>
+                </div>
+                
+                <div class="important-box">
+                    <p><strong>🎯 Sentido político criminal:</strong> Es una atenuante con un claro sentido de <span class="highlight">política criminal</span> para incentivar la colaboración con la justicia</p>
+                </div>
+                
+                <div class="info-box">
+                    <h4>🔍 Características de la colaboración:</h4>
+                    <ul>
+                        <li><strong>Debe ser sustancial:</strong> Un <span class="highlight">aporte real</span> al esclarecimiento del hecho</li>
+                        <li><strong>Momento:</strong> Puede prestarse durante la <strong>investigación</strong> o durante el <strong>juicio oral</strong></li>
+                        <li><strong>Ante quién:</strong> Puede prestarse ante:
+                            <ul style="margin-left: 20px; margin-top: 5px;">
+                                <li>Juez de Garantía</li>
+                                <li>Ministerio Público</li>
+                                <li>Policías</li>
+                                <li>Tribunal de Juicio Oral en lo Penal</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="warning-box">
+                    <p><strong>⚠️ Importante sobre los resultados:</strong></p>
+                    <p>La doctrina exige colaboración sustancial (aporte real), pero <strong>NO significa que necesariamente produzca resultados efectivos</strong></p>
+                    <p style="margin-top: 10px;">👉 Lo que importa es el <strong>esfuerzo y aporte</strong>, no necesariamente el resultado final</p>
+                </div>
+                
+                <div class="concept-card">
+                    <h4>⚖️ Evaluación judicial:</h4>
+                    <p>Es una <span class="highlight">cuestión de carácter normativo</span> que debe juzgar el tribunal caso a caso</p>
+                </div>
+            </div>
+            
+            <!-- CIRCUNSTANCIAS AGRAVANTES -->
+            <div class="section" style="background: #fff5f5; border-left: 5px solid #e74c3c;">
+                <h2 style="color: #c0392b;">⚡ Circunstancias Agravantes (Art. 12 CP)</h2>
+                
+                <div class="warning-box" style="background: #ffe6e6; border-left: 4px solid #e74c3c;">
+                    <p><strong>🔒 Características generales:</strong></p>
+                    <ul>
+                        <li><strong>Numerus clausus:</strong> Solo existen las reguladas expresamente en la ley</li>
+                        <li><strong>Principio de legalidad:</strong> No se pueden crear agravantes por analogía</li>
+                    </ul>
+                </div>
+                
+                <h3>🎭 Art. 12 N° 1: Alevosía</h3>
+                <div class="concept-card">
+                    <div class="concept-title">📜 Texto Legal</div>
+                    <p>"Cometer el delito contra las personas <strong>con alevosía</strong>, entendiéndose que la hay cuando se obra <strong>a traición o sobreseguro</strong>"</p>
+                </div>
+                
+                <div class="important-box">
+                    <p><strong>🎯 Ámbito de aplicación:</strong> Solo en <span class="highlight">delitos contra las personas</span></p>
+                </div>
+                
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Modalidad</th>
+                                <th>Descripción</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>🎭 A traición</strong></td>
+                                <td>
+                                    <ul style="margin: 5px 0;">
+                                        <li>Ocultando la <span class="highlight">intención hostil</span></li>
+                                        <li><strong>Simulando</strong> amistad o <strong>disimulando</strong> enemistad</li>
+                                        <li>Aprovechamiento de la <strong>confianza</strong> que la víctima o un tercero han depositado en el hechor</li>
+                                        <li>O que este se ha granjeado con ese objeto</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>🛡️ Sobreseguro</strong></td>
+                                <td>
+                                    <ul style="margin: 5px 0;">
+                                        <li>Actuando de manera que la víctima <span class="highlight">no pueda defenderse</span></li>
+                                        <li>Aprovechando circunstancias que garantizan la impunidad del agresor</li>
+                                        <li>Ejemplo: atacar a alguien dormido, indefenso o en condición de vulnerabilidad extrema</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- FOOTER/NAVIGATION -->
+            <div class="navigation">
+                <div style="text-align: center; width: 100%;">
+                    <p style="color: #666; font-size: 0.9em;">📚 Material de estudio - Derecho Penal II</p>
+                    <p style="color: #999; font-size: 0.8em; margin-top: 5px;">Basado en páginas 82-88 y apuntes de Bárbara González y Alanis Reveco</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+                
+                <h3>4️⃣ Art. 11 N° 10: Celo de la Justicia</h3>
+                <div class="concept-card">
+                    <div class="concept-title">📜 Texto Legal</div>
+                    <p>"El haber obrado por <strong>celo de la justicia</strong>"</p>
+                </div>
+                
+                <div class="info-box">
+                    <p><strong>💡 Concepto:</strong> El sujeto comete el hecho por <span class="highlight">"excesivo apego"</span> a la justicia, lesionando otros derechos</p>
+                </div>
+                
+                <div class="concept-card">
+                    <p><strong>👤 ¿Quién puede invocarla?</strong></p>
+                    <ul>
+                        <li>✅ Normalmente se relaciona con <strong>funcionarios públicos</strong></li>
+                        <li>⚠️ PERO ostentar dicha calidad <span class="highlight">NO es un requisito legal</span></li>
+                        <li>✅ Cualquier persona puede actuar por celo de la justicia</li>
+                    </ul>
+                </div>
+                
+                <div class="warning-box">
+                    <p><strong>📌 "Justicia" = "lo justo"</strong></p>
+                    <p>No se refiere únicamente a las actividades de la administración de justicia, sino a un concepto más amplio de lo que es justo</p>
+                </div>
